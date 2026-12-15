@@ -1265,3 +1265,14 @@
   author: signalridge
   mode: web
   image: images/armari.svg
+
+- name: notwoe
+  description: >-
+    A cross-platform ISO writer in pure Go, with a command line and a native
+    UI. It copies Linux ISOs byte for byte, builds bootable Windows USB drives,
+    writes one image to several drives at once, and verifies what it wrote with
+    SHA-256.
+  url: https://github.com/rizdarmwn/notwoe
+  author: rizdarmwn
+  mode: native
+  image: images/notwoe.jpg
