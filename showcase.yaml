@@ -1297,3 +1297,14 @@
   author: fervids
   mode: web
   image: images/tiktok-live-recorder-studio.jpg
+
+- name: MyClash
+  description: >-
+    A cross-platform proxy client built in pure Go with an embedded Mihomo
+    core and a native glass UI over a 3D solar-system backdrop. It manages
+    subscriptions and overrides, checks site availability, and supports
+    system proxy and TUN modes.
+  url: https://github.com/KevinTao/myclash
+  author: KevinTao
+  mode: native
+  image: images/myclash.jpg
