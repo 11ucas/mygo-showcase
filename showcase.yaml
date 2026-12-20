@@ -1360,3 +1360,13 @@
   author: zrcoder
   mode: native
   image: images/ndor.png
+
+- name: CoFellow
+  description: >-
+    A pure-Go AI coding partner for the desktop. It runs parallel coding
+    sessions in a native MyGo interface and hands the same workspace to your
+    phone for review and remote control.
+  url: https://github.com/xmengnet/CoFellow
+  author: xmengnet
+  mode: native
+  image: images/cofellow.jpg
